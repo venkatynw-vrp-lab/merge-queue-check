@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "is-buffer": "2.0.5",
-    "is-number": "6.0.0",
+    "is-number": "7.0.0",
     "is-odd": "3.0.1",
     "kind-of": "6.0.2",
     "ms": "2.1.3"
